@@ -139,7 +139,7 @@ body {
 /* Hero  sectioncontent */
 .hero {
   height: 100vh;
-  background: url('/img/a2.png') center center/cover no-repeat;
+  background: url('img/a2.png') center center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
